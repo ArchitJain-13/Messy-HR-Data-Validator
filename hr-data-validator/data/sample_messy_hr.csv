@@ -1,0 +1,70 @@
+Emp ID,Full Name,Email Address,Mobile No.,Aadhaar No,Joining Date,Dept,Office Location
+E1001,Aarav Mehta,aarav.mehta@acme.in,9876543210,2000 0007 9195,2022-04-18,Engineering,Indore
+E1002,Priya Nair,priya.nair@acme.in,+91 98765 43211,200000158386,05/07/2021,Human Resources,Mumbai
+E1003,Rohan D'Souza,rohan.dsouza@acme.in,098765-43212,2000-0023-7576,18-Mar-2020,Finance,Pune
+E1004,Ananya Iyer,Ananya.Iyer@ACME.IN,8123456789,200000316768,"March 3, 2023",Sales,Delhi
+E1005,मोहन लाल,mohan.lal@acme.in,7012345678,200000395950,2019-11-25,Operations,Indore
+E1006,Dr. A. P. J. Kalam,apj.kalam@acme.in,9400011122,200000475149,25.01.2018,Marketing,Bengaluru
+E1007,Sara Khan,sara.khan@acme.in,6123456780,200000554332,12/25/2023,IT,Hyderabad
+E1008,Vivek Rao,vivek.rao@acme.in,9988776655,200000633529,2024-02-29,Legal,Pune
+E1009,Meera Joshi,meera.joshi@acme.in,9123456780,200000712711,01 Jan 2021,Customer Support,Indore
+E1010,Kabir Singh,kabir.singh@acme.in,7777788888,200000791903,2026-12-20,Product,Delhi
+E1011,Isha Gupta,isha.gupta@acme.in,8899001122,200000871099,15/08/22,Design,Mumbai
+E1012,Nikhil Verma,nikhil.verma@acme.in,9012345678,200000950282,44927,Administration,Indore
+E1013,Tanvi Shah,tanvi.shah@acme.in,9811122233,200001029474,2021-09-01,enginering,Pune
+E1014,Rahul Bose,rahul.bose@acme.in,9822233344,200001108665,2020-01-13,HR,Delhi
+E1015,Neha Pillai,neha.pillai@acme.in,9833344455,200001187851,2022-06-06,  sales ,Mumbai
+E1016,Arjun Reddy,arjun.reddy@acme.in,9844455566,200001267045,2019-03-11,Finance & Accounts,Hyderabad
+E1017,Ritu Das,ritu.das@gmial.com,9855566677,200001346236,2023-08-21,Marketing,Indore
+E1018,Farhan Ali,farhan.ali@acme.in,9866677788,200001425429,03/04/2023,Operations,Pune
+,,,,,,,
+E1020,Rahul Sharma,rahul.sharma@@gmail.com,9877711122,200001583804,2022-02-14,Engineering,Indore
+E1021,Priya Menon,priya.menon.acme.in,9877711123,200001662990,2022-02-15,Finance,Pune
+E1022,Amit Patel,amit.patel@,9877711124,200001742183,2022-02-16,Sales,Delhi
+E1023,Sneha Kapoor,sneha kapoor@gmail.com,9877711125,200001821377,2022-02-17,IT,Mumbai
+E1024,Vikram Rao,vikram.rao@gmail,9877711126,200001900563,2022-02-18,Legal,Pune
+E1030,Deepa Nambiar,deepa.n@acme.in,987654321,200002375705,2021-05-03,Design,Indore
+E1031,Sameer Joshi,sameer.j@acme.in,98765432101,200002454892,2021-05-04,Design,Indore
+E1032,Lata Menon,lata.m@acme.in,5876543210,200002534083,2021-05-05,Design,Indore
+E1033,Zoya Sheikh,zoya.s@acme.in,98765abc10,200002613273,2021-05-06,Design,Indore
+E1034,Harsh Vora,harsh.v@acme.in,9.87654E+09,200002692461,2021-05-07,Design,Indore
+E1035,Pooja Jain,pooja.j@acme.in,9999999999,200002771650,2021-05-08,Design,Indore
+E1036,Chris Dsilva,chris.d@acme.in,+1 415 555 0132,200002850840,2021-05-09,Design,Indore
+E1040,Manish Tiwari,manish.t@acme.in,9811100001,23456789012,2020-07-01,Operations,Pune
+E1041,Kiran Bedi,kiran.b@acme.in,9811100002,2345678901234,2020-07-02,Operations,Pune
+E1042,Uday Kiran,uday.k@acme.in,9811100003,ABCD EFGH IJKL,2020-07-03,Operations,Pune
+E1043,Jaya Prada,jaya.p@acme.in,9811100004,012345678901,2020-07-04,Operations,Pune
+E1044,Om Prakash,om.p@acme.in,9811100005,200003484363,2020-07-05,Operations,Pune
+E1045,Gita Rao,gita.r@acme.in,9811100006,2.34568E+11,2020-07-06,Operations,Pune
+E1046,Sunil Das,sunil.d@acme.in,9811100007,,2020-07-07,Operations,Pune
+E1047,Nisha Roy,nisha.r@acme.in,9811100008,222222222222,2020-07-08,Operations,Pune
+E1050,Varun Dhawan,varun.d@acme.in,9822200001,200003959504,31/02/2023,Product,Delhi
+E1051,Alia Bhatt,alia.b@acme.in,9822200002,200004038690,2023-13-45,Product,Delhi
+E1052,Ranbir Kapoor,ranbir.k@acme.in,9822200003,200004117887,next monday,Product,Delhi
+E1053,Kriti Sanon,kriti.s@acme.in,9822200004,200004197078,,Product,Delhi
+E1054,Tiger Shroff,tiger.s@acme.in,9822200005,200004276267,2030-01-15,Product,Delhi
+E1055,Anil Kapoor,anil.k@acme.in,9822200006,200004355453,1975-01-01,Product,Delhi
+E1060,Rekha Sen,rekha.s@acme.in,9833300001,200004751401,2021-11-11,,Indore
+E1061,Jaideep Ahlawat,jaideep.a@acme.in,9833300002,200004830599,2021-11-12,Underwater Basket Weaving,Indore
+E1062,Shefali Shah,shefali.s@acme.in,9833300003,200004909782,2021-11-13,N/A,Indore
+E1070,R@hul 123,rahul.x@acme.in,9844400001,200005543301,2022-03-03,Sales,Pune
+E1071,,noname@acme.in,9844400002,200005622490,2022-03-04,Sales,Pune
+E1072,X,x.single@acme.in,9844400003,200005701685,2022-03-05,Sales,Pune
+E1080,Karan Malhotra,karan.m@acme.in,9855500001,200006335200,2022-08-01,Engineering,Indore
+E1080,Divya Reddy,divya.r@acme.in,9855500002,200006414393,2022-08-02,Engineering,Indore
+E1081,Anil Kumar,anil.kumar@acme.in,9855500003,200006493585,2022-08-03,Finance,Delhi
+e1081,Anita Kumari,anita.k@acme.in,9855500004,200006572777,2022-08-04,Finance,Delhi
+,Ghost Employee,ghost@acme.in,9855500005,200006651960,2022-08-05,Finance,Delhi
+E1090,,not-an-email,123,1234,yesterday,,Pune
+E1095,Extra Comma,extra.comma@acme.in,9866600001,200007523055,2022-09-01,Sales,Pune,stray value
+E1096,Short Row,short.row@acme.in,9866600002,200007602248
+E1100,Aditi Rao,aditi.rao@acme.in,9800000000,200007919000,2020-01-10,Engineering,Indore
+E1101,Bhavesh Patel,bhavesh.patel@acme.in,9810000001,200007998198,2021-02-11,Sales,Indore
+E1102,Charu Mehra,charu.mehra@acme.in,9820000002,200008077387,2022-03-12,Finance,Indore
+E1103,Dev Malik,dev.malik@acme.in,9830000003,200008156579,2023-04-13,Operations,Indore
+E1104,Esha Kulkarni,esha.kulkarni@acme.in,9840000004,200008235766,2024-05-14,Marketing,Indore
+E1105,Faisal Khan,faisal.khan@acme.in,9850000005,200008314951,2020-06-15,Engineering,Indore
+E1106,Gauri Naik,gauri.naik@acme.in,9860000006,200008394143,2021-07-16,Sales,Indore
+E1107,Hemant Soni,hemant.soni@acme.in,9870000007,200008473332,2022-08-17,Finance,Indore
+E1108,Indu Sharma,indu.sharma@acme.in,9880000008,200008552525,2023-09-18,Operations,Indore
+E1109,Jatin Arora,jatin.arora@acme.in,9890000009,200008631711,2024-01-10,Marketing,Indore
