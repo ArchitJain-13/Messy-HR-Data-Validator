@@ -70,3 +70,6 @@ Broken emails (`@@`, no `@`, trailing `@`, spaces, no TLD) · phones with 9/11 d
 3. **Cross-file checks:** duplicate against existing HR master (by ID, email, hashed Aadhaar).
 4. **Audit & governance:** run log, rule versioning, per-tenant rule config (JSON), role-based access, auto-expiring uploads.
 5. **API/CLI mode** reusing `pipeline.py` for automated ingestion; per-rule metrics trend over time.
+
+Live app: https://messy-hr-data-validator-88dnml35vgla9orskcznsl.streamlit.app/
+Demo recording (2 min): https://drive.google.com/file/d/1Tu_yzjN5fQgH4BGMOaP3FE2YtiuOEH4E/view?usp=sharing
